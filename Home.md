@@ -1,2 +1,2 @@
 Juste un autre blog parlant de la mode, du mariage et de la culture artisanale du Maroc en toute sa richesse et diversité. 
-Des robes telles que : la takchita, le caftan ou la robe orientales sont tout des mots synonymes du vetement artisanale marocain pour les femmes, qui a été modernisé pour devenir un symbole non-négligeable de la royaume marocaine. 
+Des robes telles que : la takchita, le [vente caftan](https://www.kenzacaftan.com/fr/6-caftan-pas-cher) ou la robe orientales sont tout des mots synonymes du vetement artisanale marocain pour les femmes, qui a été modernisé pour devenir un symbole non-négligeable de la royaume marocaine. 
